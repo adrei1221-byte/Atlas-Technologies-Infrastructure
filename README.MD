@@ -1,31 +1,55 @@
 # Atlas Technologies Infrastructure
 
-A simulated enterprise IT infrastructure project built using Windows Server 2022 and Windows 11 virtual machines. This project demonstrates the deployment and management of core Windows Server services, Active Directory, Group Policy, and shared network resources in a small enterprise environment.
+A simulated enterprise IT infrastructure built using **Windows Server 2022**, **Windows 11**, and **VirtualBox**. This repository serves as my personal infrastructure playground, where I build, test, break, and document enterprise Windows technologies through hands-on labs.
 
-## Project Status
+## Project Overview
 
-### Completed
+The goal of this repository is to develop practical experience with enterprise Windows infrastructure by deploying, configuring, troubleshooting, and documenting real-world administration scenarios in a virtual lab environment.
 
-* Windows Server installation and initial configuration
-* DNS role installation and configuration
-* DHCP role installation and scope configuration
-* Active Directory Domain Services (AD DS) deployment
-* Domain creation (`atlas.local`)
-* Domain-joined Windows 11 client (`ATLAS-PC01`)
-* Organizational Unit (OU) creation
+## Current Infrastructure Labs
+
+### Active Directory & Windows Server
+
+* Installed and configured Windows Server 2022.
+* Deployed Active Directory Domain Services (AD DS).
+* Created the `atlas.local` domain.
+* Joined a Windows 11 client (`ATLAS-PC01`) to the domain.
+* Created Organizational Units (OUs):
 
   * IT
   * HR
   * Finance
   * Operations
-* Domain user account creation and management
-* Multi-user domain sign-in testing
-* Group Policy Object (GPO) creation and implementation
+* Created and managed domain user accounts.
+* Verified multi-user domain sign-in.
 
-  * Control Panel restrictions
-  * Company wallpaper deployment
-  * Desktop share display policy
-* File sharing configuration and client access verification
+### Core Network Services
+
+* Installed and configured DNS.
+* Installed and configured DHCP.
+* Created and tested DHCP scopes.
+* Verified client IP assignment and name resolution.
+
+### Group Policy Management
+
+Implemented multiple Group Policy Objects (GPOs), including:
+
+* Control Panel restrictions
+* Company wallpaper deployment
+* Desktop share visibility policy
+
+### File Services
+
+* Configured SMB file sharing.
+* Verified client access from domain-joined computers.
+
+### Windows Storage Technologies
+
+* Built a Storage Spaces Two-Way Mirror and verified redundancy during a single disk failure.
+* Created a Dynamic Disk RAID 1 (Mirrored Volume).
+* Simulated a hot-pluggable disk failure in VirtualBox.
+* Verified **Failed Redundancy** while maintaining data accessibility.
+* Explored RAID mirror rebuilding and recovery procedures.
 
 ## Technologies Used
 
@@ -38,5 +62,26 @@ A simulated enterprise IT infrastructure project built using Windows Server 2022
 * DNS
 * DHCP
 * SMB File Sharing
+* Storage Spaces
+* Dynamic Disk RAID 1
 * Git
 * GitHub
+
+## Skills Practiced
+
+* Active Directory deployment
+* Domain administration
+* Organizational Unit design
+* User and group management
+* Group Policy configuration
+* DNS configuration
+* DHCP scope management
+* Windows client domain joining
+* SMB file sharing
+* Storage redundancy implementation
+* RAID 1 recovery and troubleshooting
+* Virtual machine administration
+
+## Ongoing Development
+
+This repository is continuously updated as I explore additional enterprise infrastructure technologies, test new configurations, troubleshoot failures, and document what I learn along the way.
