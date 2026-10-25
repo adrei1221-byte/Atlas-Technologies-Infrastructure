@@ -1,6 +1,6 @@
 # Atlas Technologies Infrastructure
 
-A simulated enterprise IT infrastructure built using **Windows Server 2022**, **Windows 11**, and **VirtualBox**. This repository serves as my personal infrastructure playground, where I build, test, break, and document enterprise Windows technologies through hands-on labs.
+A simulated enterprise IT infrastructure built using **Windows Server 2019**, **Windows 11**, and **VirtualBox**. This repository serves as my personal infrastructure playground, where I build, test, break, and document enterprise Windows technologies through hands-on labs.
 
 ## Project Overview
 
